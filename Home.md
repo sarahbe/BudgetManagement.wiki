@@ -1,5 +1,4 @@
 Welcome to the BudgetManagement wiki!
   
-[Requirements](https://github.com/sarahbe/BudgetManagement/wiki/1.-Requirements)
-
-[Desgin Document](https://github.com/sarahbe/BudgetManagement/wiki/2.-Desgin-Document)
+1.  [Requirements](https://github.com/sarahbe/BudgetManagement/wiki/1.-Requirements)
+1.  [Desgin Document](https://github.com/sarahbe/BudgetManagement/wiki/2.-Desgin-Document)
