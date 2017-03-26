@@ -1,4 +1,3 @@
-Welcome to the BudgetManagement wiki!
 ##   Introduction:
 A web application that helps to track budget and keep users on track of financial awareness by providing reports and setting expenses limit. The app also allows the user to give read/write permission to other members, as well as transferring ownership.
 
